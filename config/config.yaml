@@ -1,0 +1,102 @@
+# Wake Up Configuration File
+# Customize your clap launcher settings here
+
+# Wake Word Settings
+wake_word:
+  word: "jarvis"  # Available: bumblebee, hey siri, porcupine, view glass, hey barista, alexa, ok google, jarvis, smart mirror, computer, snowboy, americano, picovoice, grapefruit, grasshopper, pico clock, terminator, blueberry, hey google
+  activation_duration: 5  # seconds to listen for claps after wake word
+  shutdown_phrase: "shutdown"  # phrase to trigger system shutdown
+
+# Clap Detection Settings
+clap_detection:
+  threshold: 4931  # amplitude threshold for clap detection (lowered from 1800)
+  interval: 0.7  # seconds between claps in a pattern
+  triple_wait_duration: 30  # seconds to wait for triple clap after double clap
+  debounce_time: 0.1  # minimum time between clap detections
+  adaptive_threshold: false  # disable adaptive thresholding for now
+  noise_reduction: false  # disable noise reduction for now
+  sensitivity: "low"  # sensitivity level: low, medium, high
+  debug_clap_detection: false  # show detailed clap detection info
+
+# Audio Settings
+audio:
+  device_index: null  # null for default device, or specify device index
+  sample_rate: null  # null for Porcupine default
+  frame_length: null  # null for Porcupine default
+  suppress_warnings: true  # suppress ALSA/JACK warnings
+
+# App Configuration (cross-platform)
+apps:
+  double_clap:
+    - name: "spotify"
+      command: "spotify"
+      args: []
+      platform_specific:
+        darwin:
+          command: "Spotify"
+          args: ["-a"]
+        windows:
+          command: "spotify"
+          args: []
+        linux:
+          command: "spotify"
+          args: []
+    
+    - name: "vs code"
+      command: "code"
+      args: []
+      platform_specific:
+        darwin:
+          command: "Visual Studio Code"
+          args: ["-a", "~/code/tbt"]
+        windows:
+          command: "code"
+          args: []
+        linux:
+          command: "code"
+          args: []
+    
+    - name: "chrome"
+      command: "google-chrome"
+      args: []
+      platform_specific:
+        darwin:
+          command: "Google Chrome"
+          args: ["--new-window"]
+        windows:
+          command: "chrome"
+          args: []
+        linux:
+          command: "google-chrome"
+          args: []
+      
+
+  triple_clap:
+    - name: "Instagram Video"
+      command: "xdg-open"
+      args: ["https://www.instagram.com/p/DMZ58Whvfir/"]
+      platform_specific:
+        darwin:
+          command: "open"
+          args: ["https://www.instagram.com/p/DMZ58Whvfir/"]
+        windows:
+          command: "start"
+          args: ["https://www.instagram.com/p/DMZ58Whvfir/"]
+        linux:
+          command: "xdg-open"
+          args: ["https://www.instagram.com/p/DMZ58Whvfir/"]
+
+# Logging Settings
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  file: "wake-up.log"
+  max_size: "10MB"
+  backup_count: 5
+  console_output: true
+
+# Debug Settings
+debug:
+  enabled: false
+  show_amplitude: false
+  show_timing: false
+  save_audio: false  # save audio samples for debugging

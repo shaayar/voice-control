@@ -1,0 +1,260 @@
+2026-02-08 11:13:33 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:13:33 - wake_up - INFO - Available wake words: terminator, hey siri, view glass, grasshopper, blueberry, americano, snowboy, alexa, grapefruit, hey google, porcupine, bumblebee, pico clock, smart mirror, hey barista, jarvis, picovoice, computer, ok google
+2026-02-08 11:13:33 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:13:33 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:13:33 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:13:33 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:13:33 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:13:33 - wake_up - INFO - Starting main loop
+2026-02-08 11:13:58 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:14:03 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:14:23 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:14:28 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:14:32 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:14:37 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:14:40 - wake_up - INFO - Cleaning up resources...
+2026-02-08 11:14:40 - wake_up - INFO - Detection statistics: {'total_claps_detected': 0, 'false_positives_prevented': 6, 'current_threshold': 1800, 'noise_level': np.float64(134.5)}
+2026-02-08 11:15:24 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:15:24 - wake_up - INFO - Available wake words: grasshopper, computer, alexa, snowboy, blueberry, americano, ok google, jarvis, picovoice, hey siri, smart mirror, view glass, hey barista, terminator, bumblebee, hey google, porcupine, pico clock, grapefruit
+2026-02-08 11:15:24 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:15:24 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:15:24 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:15:25 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:15:25 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:15:25 - wake_up - INFO - Starting main loop
+2026-02-08 11:15:35 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:15:40 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:15:49 - wake_up - INFO - Cleaning up resources...
+2026-02-08 11:15:49 - wake_up - INFO - Detection statistics: {'total_claps_detected': 0, 'false_positives_prevented': 2, 'current_threshold': 1800, 'noise_level': np.float64(306.16)}
+2026-02-08 11:18:20 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:18:20 - wake_up - INFO - Available wake words: alexa, blueberry, ok google, smart mirror, pico clock, americano, hey siri, hey google, jarvis, terminator, bumblebee, grasshopper, grapefruit, computer, hey barista, picovoice, view glass, snowboy, porcupine
+2026-02-08 11:18:20 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:18:20 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:18:20 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:18:20 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:18:20 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:18:20 - wake_up - INFO - Starting main loop
+2026-02-08 11:18:23 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:18:28 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:19:01 - wake_up - INFO - Cleaning up resources...
+2026-02-08 11:19:01 - wake_up - INFO - Detection statistics: {'total_claps_detected': 0, 'false_positives_prevented': 2, 'current_threshold': 1200, 'noise_level': np.float64(299.06)}
+2026-02-08 11:19:06 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:19:06 - wake_up - INFO - Available wake words: view glass, hey google, grasshopper, snowboy, alexa, pico clock, hey siri, bumblebee, hey barista, americano, picovoice, computer, jarvis, blueberry, ok google, smart mirror, terminator, grapefruit, porcupine
+2026-02-08 11:19:06 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:19:06 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:19:06 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:19:06 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:19:06 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:19:06 - wake_up - INFO - Starting main loop
+2026-02-08 11:19:11 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:19:16 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:19:17 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:19:17 - wake_up - INFO - Available wake words: bumblebee, hey barista, jarvis, view glass, grasshopper, hey siri, porcupine, hey google, pico clock, grapefruit, alexa, picovoice, smart mirror, snowboy, computer, terminator, blueberry, ok google, americano
+2026-02-08 11:19:17 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:19:17 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:19:17 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:19:17 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:19:17 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:19:17 - wake_up - INFO - Starting main loop
+2026-02-08 11:19:22 - wake_up - INFO - Cleaning up resources...
+2026-02-08 11:19:22 - wake_up - INFO - Detection statistics: {'total_claps_detected': 0, 'false_positives_prevented': 3, 'current_threshold': 1200, 'noise_level': np.float64(260.98)}
+2026-02-08 11:19:25 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:19:30 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:20:08 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:20:08 - wake_up - INFO - Available wake words: ok google, hey google, hey barista, bumblebee, terminator, alexa, smart mirror, pico clock, blueberry, snowboy, view glass, jarvis, hey siri, porcupine, grasshopper, grapefruit, americano, computer, picovoice
+2026-02-08 11:20:08 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:20:08 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:20:08 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:20:08 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:20:08 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:20:08 - wake_up - INFO - Starting main loop
+2026-02-08 11:20:11 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:20:16 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:24:35 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:24:35 - wake_up - INFO - Available wake words: jarvis, computer, hey barista, terminator, blueberry, picovoice, hey google, bumblebee, view glass, grasshopper, pico clock, alexa, grapefruit, americano, hey siri, snowboy, porcupine, smart mirror, ok google
+2026-02-08 11:24:35 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:24:35 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:24:35 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:24:36 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:24:36 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:24:36 - wake_up - INFO - Starting main loop
+2026-02-08 11:24:40 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:24:45 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:25:00 - wake_up - INFO - Cleaning up resources...
+2026-02-08 11:25:00 - wake_up - INFO - Detection statistics: {'total_claps_detected': 0, 'false_positives_prevented': 2, 'current_threshold': 1200, 'noise_level': np.float64(400.82)}
+2026-02-08 11:26:53 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:26:53 - wake_up - INFO - Available wake words: bumblebee, alexa, porcupine, americano, computer, blueberry, hey barista, terminator, ok google, jarvis, view glass, hey siri, hey google, grapefruit, grasshopper, smart mirror, picovoice, pico clock, snowboy
+2026-02-08 11:26:53 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:26:53 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:26:53 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:26:53 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:26:53 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:26:53 - wake_up - INFO - Starting main loop
+2026-02-08 11:26:56 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:27:01 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:27:04 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:27:09 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:27:16 - wake_up - INFO - Cleaning up resources...
+2026-02-08 11:27:16 - wake_up - INFO - Detection statistics: {'total_claps_detected': 0, 'false_positives_prevented': 4, 'current_threshold': 4931, 'noise_level': np.float64(301.94)}
+2026-02-08 11:28:41 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:28:41 - wake_up - INFO - Available wake words: hey siri, alexa, picovoice, snowboy, pico clock, smart mirror, porcupine, hey google, jarvis, bumblebee, americano, blueberry, hey barista, grapefruit, ok google, computer, terminator, grasshopper, view glass
+2026-02-08 11:28:41 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:28:41 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:28:41 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:28:42 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:28:42 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:28:42 - wake_up - INFO - Starting main loop
+2026-02-08 11:28:55 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:29:00 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:29:33 - wake_up - INFO - Cleaning up resources...
+2026-02-08 11:29:33 - wake_up - INFO - Detection statistics: {'total_claps_detected': 0, 'false_positives_prevented': 3, 'current_threshold': 4931, 'noise_level': np.float64(180.5)}
+2026-02-08 11:30:16 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:30:16 - wake_up - INFO - Available wake words: americano, hey barista, alexa, snowboy, porcupine, hey google, grasshopper, blueberry, computer, smart mirror, view glass, ok google, bumblebee, jarvis, grapefruit, terminator, hey siri, pico clock, picovoice
+2026-02-08 11:30:16 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:30:16 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:30:16 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:30:16 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:30:16 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:30:16 - wake_up - INFO - Starting main loop
+2026-02-08 11:30:23 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:30:28 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:30:30 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:31:56 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:31:56 - wake_up - INFO - Available wake words: computer, bumblebee, blueberry, hey barista, alexa, snowboy, ok google, porcupine, picovoice, hey siri, hey google, terminator, grapefruit, smart mirror, view glass, americano, grasshopper, jarvis, pico clock
+2026-02-08 11:31:56 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:31:56 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:31:56 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:31:56 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:31:56 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:31:56 - wake_up - INFO - Starting main loop
+2026-02-08 11:32:02 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:32:07 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:35:05 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:35:05 - wake_up - INFO - Available wake words: pico clock, jarvis, view glass, hey google, grapefruit, smart mirror, bumblebee, americano, hey barista, ok google, alexa, porcupine, snowboy, terminator, computer, picovoice, blueberry, grasshopper, hey siri
+2026-02-08 11:35:05 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:35:05 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:35:05 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:35:06 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:35:06 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:35:06 - wake_up - INFO - Starting main loop
+2026-02-08 11:35:36 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:35:36 - wake_up - INFO - Available wake words: view glass, jarvis, bumblebee, grasshopper, grapefruit, alexa, smart mirror, snowboy, blueberry, hey google, americano, computer, picovoice, terminator, hey barista, hey siri, porcupine, ok google, pico clock
+2026-02-08 11:35:36 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:35:36 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:35:36 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:35:36 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:35:36 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:35:36 - wake_up - INFO - Starting main loop
+2026-02-08 11:35:40 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:35:45 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:35:48 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:35:53 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:35:59 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:36:04 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:36:07 - wake_up - INFO - Cleaning up resources...
+2026-02-08 11:36:07 - wake_up - INFO - Detection statistics: {'total_claps_detected': 0, 'false_positives_prevented': 20, 'current_threshold': 4931, 'noise_level': 0.0}
+2026-02-08 11:36:36 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:36:36 - wake_up - INFO - Available wake words: hey barista, alexa, bumblebee, ok google, hey google, view glass, snowboy, jarvis, porcupine, blueberry, grapefruit, pico clock, computer, americano, smart mirror, terminator, picovoice, grasshopper, hey siri
+2026-02-08 11:36:36 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:36:36 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:36:36 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:36:37 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:36:37 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:36:37 - wake_up - INFO - Starting main loop
+2026-02-08 11:36:40 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:36:45 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:36:49 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:37:14 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:37:14 - wake_up - INFO - Available wake words: americano, jarvis, grapefruit, bumblebee, grasshopper, porcupine, view glass, hey siri, computer, terminator, alexa, pico clock, picovoice, hey barista, ok google, hey google, snowboy, blueberry, smart mirror
+2026-02-08 11:37:14 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:37:14 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:37:14 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:37:15 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:37:15 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:37:15 - wake_up - INFO - Starting main loop
+2026-02-08 11:37:18 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:37:19 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:37:20 - wake_up - INFO - Successfully launched apps for double clap pattern
+2026-02-08 11:37:20 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:37:20 - wake_up - INFO - Entered triple wait mode for 30 seconds
+2026-02-08 11:39:04 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:39:04 - wake_up - INFO - Available wake words: americano, hey google, picovoice, ok google, computer, hey siri, snowboy, bumblebee, pico clock, view glass, blueberry, alexa, smart mirror, grasshopper, terminator, porcupine, jarvis, grapefruit, hey barista
+2026-02-08 11:39:04 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:39:04 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:39:04 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:39:04 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:39:04 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:39:04 - wake_up - INFO - Starting main loop
+2026-02-08 11:39:06 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:39:08 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:39:09 - wake_up - INFO - Successfully launched apps for double clap pattern
+2026-02-08 11:39:09 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:39:09 - wake_up - INFO - Entered triple wait mode for 30 seconds
+2026-02-08 11:39:15 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:39:17 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:39:17 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:39:20 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:39:20 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:39:21 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:39:21 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:39:22 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:39:22 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:39:39 - wake_up - INFO - Exited triple wait mode
+2026-02-08 11:41:08 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:41:10 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:41:11 - wake_up - INFO - Successfully launched apps for double clap pattern
+2026-02-08 11:41:11 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:41:11 - wake_up - INFO - Entered triple wait mode for 30 seconds
+2026-02-08 11:41:41 - wake_up - INFO - Exited triple wait mode
+2026-02-08 11:49:29 - wake_up - INFO - Cleaning up resources...
+2026-02-08 11:49:29 - wake_up - INFO - Detection statistics: {'total_claps_detected': 24, 'false_positives_prevented': 0, 'current_threshold': 4931, 'noise_level': 0.0}
+2026-02-08 11:49:34 - wake_up - INFO - Detected OS: Linux
+2026-02-08 11:49:34 - wake_up - INFO - Available wake words: blueberry, jarvis, hey siri, snowboy, view glass, hey barista, pico clock, grasshopper, smart mirror, ok google, grapefruit, hey google, bumblebee, americano, terminator, picovoice, alexa, porcupine, computer
+2026-02-08 11:49:34 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 11:49:34 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 11:49:34 - wake_up - WARNING - Failed to initialize shutdown detector: One or more keywords are not available by default. Available default keywords are:\nblueberry, jarvis, hey siri, snowboy, view glass, hey barista, pico clock, grasshopper, smart mirror, ok google, grapefruit, hey google, bumblebee, americano, terminator, picovoice, alexa, porcupine, computer
+2026-02-08 11:49:34 - wake_up - INFO - All components initialized successfully
+2026-02-08 11:49:34 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 11:49:34 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 11:49:34 - wake_up - INFO - Starting main loop
+2026-02-08 11:49:38 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 11:49:39 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 11:49:40 - wake_up - INFO - Successfully launched apps for double clap pattern
+2026-02-08 11:49:40 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 11:49:40 - wake_up - INFO - Entered triple wait mode for 30 seconds
+2026-02-08 11:50:10 - wake_up - INFO - Exited triple wait mode
+2026-02-08 11:50:36 - wake_up - INFO - Cleaning up resources...
+2026-02-08 11:50:36 - wake_up - INFO - Detection statistics: {'total_claps_detected': 4, 'false_positives_prevented': 0, 'current_threshold': 4931, 'noise_level': 0.0}
+2026-02-08 13:29:58 - wake_up - INFO - Detected OS: Linux
+2026-02-08 13:29:58 - wake_up - INFO - Available wake words: pico clock, computer, blueberry, alexa, hey barista, bumblebee, hey google, grasshopper, smart mirror, view glass, hey siri, grapefruit, picovoice, jarvis, ok google, americano, porcupine, snowboy, terminator
+2026-02-08 13:29:58 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 13:29:58 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 13:29:58 - wake_up - WARNING - Failed to initialize shutdown detector: One or more keywords are not available by default. Available default keywords are:\npico clock, computer, blueberry, alexa, hey barista, bumblebee, hey google, grasshopper, smart mirror, view glass, hey siri, grapefruit, picovoice, jarvis, ok google, americano, porcupine, snowboy, terminator
+2026-02-08 13:29:58 - wake_up - INFO - All components initialized successfully
+2026-02-08 13:29:58 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 13:29:58 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 13:29:58 - wake_up - INFO - Starting main loop
+2026-02-08 13:30:02 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 13:30:03 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 13:30:04 - wake_up - INFO - Successfully launched apps for double clap pattern
+2026-02-08 13:30:04 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 13:30:04 - wake_up - INFO - Entered triple wait mode for 30 seconds
+2026-02-08 13:30:35 - wake_up - INFO - Exited triple wait mode
+2026-02-08 13:39:20 - wake_up - INFO - Cleaning up resources...
+2026-02-08 13:39:20 - wake_up - INFO - Detection statistics: {'total_claps_detected': 3, 'false_positives_prevented': 0, 'current_threshold': 4931, 'noise_level': 0.0}
+2026-02-08 13:39:23 - wake_up - INFO - Detected OS: Linux
+2026-02-08 13:39:23 - wake_up - INFO - Available wake words: pico clock, americano, smart mirror, grasshopper, hey google, porcupine, alexa, terminator, blueberry, ok google, view glass, grapefruit, computer, jarvis, snowboy, hey barista, hey siri, picovoice, bumblebee
+2026-02-08 13:39:23 - wake_up - INFO - Wake word 'jarvis' loaded successfully
+2026-02-08 13:39:23 - wake_up - INFO - This runs 100% locally - no internet needed
+2026-02-08 13:39:23 - wake_up - WARNING - Failed to initialize shutdown detector: One or more keywords are not available by default. Available default keywords are:\npico clock, americano, smart mirror, grasshopper, hey google, porcupine, alexa, terminator, blueberry, ok google, view glass, grapefruit, computer, jarvis, snowboy, hey barista, hey siri, picovoice, bumblebee
+2026-02-08 13:39:23 - wake_up - INFO - All components initialized successfully
+2026-02-08 13:39:23 - wake_up - INFO - Listening for 'jarvis'...
+2026-02-08 13:39:23 - wake_up - INFO - Say the wake word to start clap detection
+2026-02-08 13:39:23 - wake_up - INFO - Starting main loop
+2026-02-08 13:39:26 - wake_up - INFO - Activated clap listening mode for 5 seconds
+2026-02-08 13:39:27 - wake_up - INFO - Clap pattern detected: 2 claps
+2026-02-08 13:39:28 - wake_up - INFO - Successfully launched apps for double clap pattern
+2026-02-08 13:39:28 - wake_up - INFO - Deactivated clap listening mode
+2026-02-08 13:39:28 - wake_up - INFO - Entered triple wait mode for 30 seconds
+2026-02-08 13:39:49 - wake_up - INFO - Cleaning up resources...
+2026-02-08 13:39:49 - wake_up - INFO - Detection statistics: {'total_claps_detected': 4, 'false_positives_prevented': 0, 'current_threshold': 4931, 'noise_level': 0.0}
