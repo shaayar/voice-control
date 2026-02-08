@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Wake Up - Clap-Activated App Launcher (Refactored)
+Voice Control - Voice-Activated App Launcher (Refactored)
 Control your computer with voice and claps!
 
 Say a wake word to activate, then use clap patterns to launch apps.
 Uses Porcupine for fast, offline wake word detection.
 
-GitHub: https://github.com/shaayar/wake-up
+GitHub: https://github.com/shaayar/voice-control
 """
 
 import pyaudio

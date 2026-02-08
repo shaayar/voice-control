@@ -51,7 +51,7 @@ def main():
             return
         
         print("=" * 60)
-        print("  🎯 VOICE APP LAUNCHER")
+        print("  🎤 VOICE CONTROL - PC Control System")
         print("=" * 60)
         print("\n🎤 Say 'Jarvis, open [app name]' to launch specific apps")
         print("🔄 Use Ctrl+C to stop\n")

@@ -110,7 +110,7 @@ class ConfigManager:
             },
             'logging': {
                 'level': 'INFO',
-                'file': 'wake-up.log',
+                'file': 'voice-control.log',
                 'max_size': '10MB',
                 'backup_count': 5,
                 'console_output': True

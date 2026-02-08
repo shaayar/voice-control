@@ -82,7 +82,7 @@ class UnifiedLauncher:
             log_config = self.config_manager.get('logging', {})
             self.logger = setup_logging(
                 level=log_config.get('level', 'INFO'),
-                log_file=log_config.get('file', 'logs/wake-up.log'),
+                log_file=log_config.get('file', 'logs/voice-control.log'),
                 console_output=log_config.get('console_output', True)
             )
             
@@ -270,12 +270,14 @@ class UnifiedLauncher:
     def run(self) -> None:
         """Main execution loop"""
         print("\n" + "="*60)
-        print("  👏 WAKE UP - Clap Launcher (Refactored)")
+        print("  🎤 VOICE CONTROL - PC Control System")
         print("="*60)
-        print("\n🚀 100% LOCAL - No internet needed!")
+        print("\n🚀 Fast voice processing with Picovoice API!")
+        print("🖥️ Control your PC with voice commands")
         print("🗣️  Say wake word → 👏👏 Double clap → Launch apps")
         print("⏳  Then 30 sec window → 👏👏👏 Triple clap → Open video")
         print("🔄 Say wake word anytime to exit triple wait mode")
+        print("🔐 Future: Voice locking for owner-only access")
         print("\nPress Ctrl+C to exit\n")
         
         self.start_audio_stream()

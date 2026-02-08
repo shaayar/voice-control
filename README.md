@@ -1,21 +1,22 @@
-# Wake Up - Voice & Clap Detection System
+# 🎤 Voice Control - Voice-Activated PC Control System
 
-A modular voice-controlled application launcher that responds to wake words and clap patterns.
+A **voice-activated PC control system** that uses wake words and claps to control your computer. Uses Picovoice Porcupine API for fast, accurate voice detection while keeping all processing local on your machine.
 
 ## 🚀 Features
 
-- **Voice Wake Word Detection** - Say "Jarvis" to activate
-- **Clap Pattern Recognition** - Double/triple claps for different actions
-- **Custom App Launcher** - Launch any applications you want
-- **Voice Commands** - Custom phrases for system control
-- **Cross-Platform** - Works on Windows, macOS, and Linux
-- **100% Local** - No internet required
-- **Modular Architecture** - Clean, maintainable code
+- **🎯 Wake Word Detection** - Say "Jarvis" to activate system
+- **👏 Clap Detection** - Double/triple claps to launch apps and control PC
+- **🎤 Voice App Launcher** - Launch apps by name ("Jarvis, open Spotify")
+- **🔐 Voice Security** - Future voice locking system for owner-only access
+- **⚡ Fast Response** - Uses Picovoice API for real-time voice processing
+- **🖥️ PC Control** - Control your computer with voice commands
+- **⚙️ Highly Configurable** - YAML-based configuration
+- **📝 Debug Tools** - Calibration and amplitude testing utilities
 
 ## 📁 Project Structure
 
 ```
-wake-up/
+voice-control/
 ├── src/                    # Core application modules
 │   ├── __init__.py
 │   ├── clap_launcher.py      # Main application logic
@@ -32,13 +33,14 @@ wake-up/
 ├── config/                 # Configuration files
 │   └── config.yaml         # Main configuration
 ├── logs/                   # Log files
-│   └── wake-up.log        # Application logs
+│   └── voice-control.log   # Application logs
 ├── backups/                # Backup archives
-│   ├── wake-up-backup-V0.zip
-│   └── wake-up-backup-V1.zip
+│   ├── voice-control-backup-V0.zip
+│   └── voice-control-backup-V1.zip
 ├── docs/                   # Documentation
 ├── main.py                 # Application entry point
 ├── requirements.txt         # Python dependencies
+├── voice_apps.py          # Voice app launcher
 └── README.md              # This file
 ```
 
@@ -46,7 +48,7 @@ wake-up/
 
 1. **Clone and setup:**
    ```bash
-   cd wake-up
+   cd voice-control
    python3 -m venv venv
    source venv/bin/activate
    pip install -r requirements.txt
@@ -86,6 +88,9 @@ wake-up/
 - Triple clap (👏👏👏) → Open video/website
 - Say "Jarvis, open [app]" → Launch specific app
 - Say "shutdown computer" → Power off system
+- 🚀 Fast voice processing with Picovoice API
+- 🖥️ Control your PC with voice commands
+- 🔐 Future: Voice locking for owner-only access
 
 ## ⚙️ Configuration
 

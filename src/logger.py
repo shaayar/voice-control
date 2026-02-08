@@ -41,7 +41,7 @@ class WakeUpLogger:
             self.logger.addHandler(console_handler)
         
         # File handler with rotation
-        log_file = self.config.get('file', 'wake-up.log')
+        log_file = self.config.get('file', 'voice-control.log')
         if log_file:
             try:
                 max_size = self._parse_size(self.config.get('max_size', '10MB'))
